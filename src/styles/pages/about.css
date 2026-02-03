@@ -1,0 +1,26 @@
+.about-container {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.about-container .title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffe6c4;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+
+.brand-story {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #f5e6d3;
+  background: rgba(255, 235, 205, 0.06);
+  padding: 1.8rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 200, 150, 0.15);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+}
